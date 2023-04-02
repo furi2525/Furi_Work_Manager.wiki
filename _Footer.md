@@ -1,0 +1,2 @@
+* [ホーム](https://github.com/furi2525/Furi_Work_Manager/wiki)
+* [技術解説](https://github.com/furi2525/Furi_Work_Manager/wiki/%E3%82%B3%E3%83%BC%E3%83%89%E3%82%84%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E8%AA%AC%E6%98%8E)
