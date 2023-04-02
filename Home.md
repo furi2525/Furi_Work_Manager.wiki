@@ -7,5 +7,8 @@
 * 誰がその月に何回の出勤、欠勤、無断欠勤、遅刻をしたかがわかります。また給与も表示します。
 
 # 参考画像
-
+![LINEQRコード](https://github.com/furi2525/Furi_Work_Manager/blob/main/sample/LINE_QR.png)
+![ライントーク1](https://github.com/furi2525/Furi_Work_Manager/blob/main/sample/LINE_talk_1.PNG)
+![ライントーク2](https://github.com/furi2525/Furi_Work_Manager/blob/main/sample/LINE_talk_2.PNG)
+![ライントーク3](https://github.com/furi2525/Furi_Work_Manager/blob/main/sample/LINE_talk_3.PNG)
 
