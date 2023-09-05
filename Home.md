@@ -1,6 +1,6 @@
 # Furi_Work_Managerについて
 * 勤怠管理用のWebアプリケーションです。
-[リンクはこちら](http://furi0web.php.xdomain.jp/index.php)
+[リンクはこちら](http://furi0web.php.xdomain.jp/FWM/index.php)
 * 管理者はラインで遅刻、欠勤の通知を受け取れます。
 * 労働者はラインで出勤、退勤、欠勤を入力します。また遅刻すると通知が来ます。
 * 出勤や退勤は入力が大変なため、QRコードを読みとり簡単に送信することを想定しています。
